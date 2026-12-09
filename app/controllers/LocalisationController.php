@@ -12,4 +12,4 @@
         ['nom' => 'Emplacements tentes', 'x' => 62, 'y' => 26]
         ];
         
-require __DIR__ . '../views/localisation.php';
+require __DIR__ . '/../views/localisation.php';

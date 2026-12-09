@@ -1,23 +1,20 @@
-<?php
-require __DIR__ . '../controllers/localisation.php';
-?>
-
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Plan du camping</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
     <div class="plan">
-        <img src="img/plan-camping.png" alt="Plan du camping">
+        <img src="img/preview_camping.png" alt="Plan du camping">
+        <?php foreach ($points as $point) : ?>
+            <div class="point" style="left: <?= $point['x'] ?>%; top: <?= $point['y'] ?>%"><?= $point['nom'] ?></div>
+        <?php endforeach; ?>
     </div>
-
-    <?php foreach ($points as $point): ?>
-        
-
-    
 </body>
+
 </html>
