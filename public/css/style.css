@@ -387,3 +387,29 @@ button:focus-visible {
     width: 100%;
     display: block;
     }
+
+/* ---------- Valeurs ---------- */
+.valeurs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--s5) var(--s4);
+}
+
+.valeur svg {
+  width: 32px;
+  height: 32px;
+  margin-bottom: var(--s3);
+  fill: none;
+  stroke: var(--tilleul);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.valeur h3 { margin-bottom: var(--s2); }
+
+@media (max-width: 900px) {
+  .valeurs { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) {
+  .valeurs { grid-template-columns: 1fr; }
+}
