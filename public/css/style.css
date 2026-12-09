@@ -282,3 +282,100 @@ button:focus-visible {
 @media (max-width: 900px) {
   .footer-inner { flex-direction: column; }
 }
+
+/* ---------- Accueil ---------- */
+.surtitre {
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ocre-texte);
+  margin-bottom: var(--s2);
+}
+
+.section { margin-top: var(--s6); }
+.section h2 { margin-bottom: var(--s4); }
+
+/* Bloc d'accueil */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s5);
+  align-items: center;
+}
+.hero h1 { margin-bottom: var(--s3); }
+.chapo { margin-bottom: var(--s4); color: var(--ink-muted); }
+
+.photo {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--r-bloc);
+}
+.photo-vide {
+  background: linear-gradient(135deg, var(--fleur), var(--pierre));
+}
+
+/* Grilles et cartes */
+.grille {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--s4);
+}
+.grille-3 { grid-template-columns: repeat(3, 1fr); }
+
+.carte {
+  background: var(--pierre);
+  border-radius: var(--r-bouton);
+  padding: var(--s4);
+  box-shadow: var(--ombre);
+}
+.carte h3 { margin-bottom: var(--s2); }
+.carte-eau { border-top: 4px solid var(--dordogne); }
+.carte-eau h3 { color: var(--dordogne); }
+
+.prix {
+  margin-top: var(--s3);
+  font-weight: 700;
+  color: var(--ocre-texte);
+}
+
+/* Étiquettes de zone (le nom est écrit, la couleur ne porte pas l'info seule) */
+.etiquette {
+  display: inline-block;
+  margin-bottom: var(--s3);
+  padding: var(--s1) var(--s3);
+  border-radius: 999px;
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 700;
+  color: #fff;
+}
+.zone-campeurs { background: var(--tilleul); }
+.zone-passage  { background: var(--dordogne); }
+.zone-famille  { background: var(--ocre-texte); }
+.zone-nature   { background: var(--noyer); }
+
+/* Avis et infos pratiques */
+.infos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s5);
+  background: var(--pierre);
+  border-radius: var(--r-bloc);
+  padding: var(--s5);
+}
+.note { font-size: 22px; line-height: 30px; }
+.etoiles { color: var(--ocre); letter-spacing: 2px; }
+.liste-infos { list-style: none; }
+.liste-infos li { padding: var(--s1) 0; }
+
+@media (max-width: 900px) {
+  .hero, .infos { grid-template-columns: 1fr; }
+  .grille, .grille-3 { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) {
+  .grille, .grille-3 { grid-template-columns: 1fr; }
+  .infos { padding: var(--s4); }
+}
