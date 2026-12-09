@@ -1,0 +1,62 @@
+/* Charte graphique "Sous les tilleuls" */
+:root {
+    --fond: #fbf8f1;
+    --pierre: #f1e6cf;
+    --fleur: #dde8b5;
+    --ligne: #e2d7c0;
+    --tilleul: #3f6b2f;
+    --tilleul-fonce: #2c4d21;
+    --ocre-texte: #8a5a12;
+    --ink: #2a2a22;
+    --ink-muted: #5e5b4f;
+    --on-sombre: #ffffff;
+    --font-titre: "Lora", Georgia, serif;
+    --font-texte: "Nunito Sans", Arial, sans-serif;
+    --radius-md: 8px;
+    --ombre-carte: 0 2px 8px rgba(42, 42, 34, 0.08);
+}
+
+body {
+    margin: 0;
+    background: var(--fond);
+    font-family: var(--font-texte);
+    font-size: 16px;
+    line-height: 26px;
+    color: var(--ink);
+}
+
+h1, h2, h3 { font-family: var(--font-titre); }
+
+.hero {
+    background: var(--tilleul);
+    color: var(--on-sombre);
+    text-align: center;
+    padding: 64px 16px;
+}
+.hero h1 { margin: 0 0 8px; font-size: 40px; line-height: 48px; }
+.hero p { margin: 0; font-size: 18px; color: var(--fleur); }
+
+.presentation { max-width: 1100px; margin: auto; padding: 40px 16px; }
+.presentation h2 { color: var(--tilleul); text-align: center; font-size: 30px; line-height: 38px; }
+
+.grille {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+}
+.carte {
+    background: var(--pierre);
+    border: 1px solid var(--ligne);
+    border-radius: var(--radius-md);
+    box-shadow: var(--ombre-carte);
+    padding: 24px;
+}
+.carte h3 { margin-top: 0; color: var(--tilleul); font-size: 22px; line-height: 30px; }
+.carte ul { padding-left: 20px; margin: 0 0 16px; }
+.carte a { color: var(--tilleul); font-weight: 700; }
+.carte a:hover { color: var(--tilleul-fonce); }
+
+@media (max-width: 600px) {
+    .hero h1 { font-size: 30px; line-height: 38px; }
+    .presentation h2 { font-size: 24px; line-height: 32px; }
+}
