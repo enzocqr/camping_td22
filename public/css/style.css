@@ -379,3 +379,11 @@ button:focus-visible {
   .grille, .grille-3 { grid-template-columns: 1fr; }
   .infos { padding: var(--s4); }
 }
+.plan {
+    position: relative;
+    max-width: 1000px;
+    }
+    .plan img {
+    width: 100%;
+    display: block;
+    }
