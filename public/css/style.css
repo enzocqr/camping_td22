@@ -1,0 +1,284 @@
+/* ==========================================================
+   Camping Sous les tilleuls : feuille de style principale
+   Suit la charte graphique (couleurs, polices, espacements)
+   ========================================================== */
+
+:root {
+  /* Couleurs */
+  --tilleul: #3f6b2f;
+  --tilleul-fonce: #2c4d21;
+  --fleur: #dde8b5;
+  --pierre: #f1e6cf;
+  --fond: #fbf8f1;
+  --ligne: #e2d7c0;
+  --dordogne: #2d6a84;
+  --ocre: #b8781c;
+  --ocre-texte: #8a5a12;
+  --pourpre: #7b2d3b;
+  --noyer: #5c3d26;
+  --ink: #2a2a22;
+  --ink-muted: #5e5b4f;
+  --erreur: #b3261e;
+
+  /* Espacements (base 8 px) */
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 16px;
+  --s4: 24px;
+  --s5: 40px;
+  --s6: 64px;
+
+  /* Arrondis et ombre */
+  --r-champ: 4px;
+  --r-bouton: 8px;
+  --r-bloc: 16px;
+  --ombre: 0 2px 8px rgba(42, 42, 34, 0.08);
+
+  --largeur: 1100px;
+}
+
+/* ---------- Base ---------- */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Nunito Sans", system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 26px;
+  font-weight: 400;
+  color: var(--ink);
+  background: var(--fond);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: var(--largeur);
+  margin: 0 auto;
+  padding: var(--s5) var(--s4);
+}
+
+h1, h2, h3 {
+  font-family: "Lora", Georgia, serif;
+  color: var(--tilleul);
+}
+h1 { font-size: 40px; line-height: 48px; font-weight: 700; }
+h2 { font-size: 30px; line-height: 38px; font-weight: 700; }
+h3 { font-size: 22px; line-height: 30px; font-weight: 600; }
+
+@media (max-width: 800px) {
+  h1 { font-size: 30px; line-height: 38px; }
+  h2 { font-size: 24px; line-height: 32px; }
+}
+
+a { color: var(--tilleul); }
+a:hover { color: var(--tilleul-fonce); }
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--dordogne);
+  outline-offset: 2px;
+}
+
+/* ---------- Boutons ---------- */
+.btn {
+  display: inline-block;
+  padding: var(--s2) var(--s4);
+  border-radius: var(--r-bouton);
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background .2s, color .2s;
+}
+.btn-primary {
+  background: var(--tilleul);
+  color: #fff;
+  border: 2px solid var(--tilleul);
+}
+.btn-primary:hover { background: var(--tilleul-fonce); border-color: var(--tilleul-fonce); color: #fff; }
+
+.btn-secondary {
+  background: transparent;
+  color: var(--tilleul);
+  border: 2px solid var(--tilleul);
+}
+.btn-secondary:hover { background: var(--fleur); color: var(--tilleul-fonce); }
+
+/* ---------- Navbar ---------- */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--fond);
+  border-bottom: 1px solid var(--ligne);
+}
+
+.navbar-inner {
+  max-width: var(--largeur);
+  margin: 0 auto;
+  padding: 0 var(--s4);
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s4);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  color: var(--tilleul);
+  text-decoration: none;
+  font-family: "Lora", Georgia, serif;
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 30px;
+}
+.logo:hover { color: var(--tilleul-fonce); }
+.logo svg { width: 32px; height: 32px; flex: none; }
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: var(--s1);
+  list-style: none;
+}
+.menu a {
+  display: block;
+  padding: var(--s2) var(--s3);
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: var(--r-bouton);
+  transition: background .2s, color .2s;
+}
+.menu a:hover { background: var(--fleur); color: var(--tilleul-fonce); }
+
+/* Lien actif : couleur + soulignement (pas la couleur seule) */
+.menu a.active {
+  color: var(--tilleul);
+  box-shadow: inset 0 -3px 0 var(--tilleul);
+  border-radius: 0;
+}
+
+/* Bouton « Réserver mon séjour » dans le menu */
+.menu .cta {
+  margin-left: var(--s3);
+  background: var(--tilleul);
+  color: #fff;
+}
+.menu .cta:hover { background: var(--tilleul-fonce); color: #fff; }
+
+/* Sélecteur de langue FR | EN */
+.lang {
+  margin-left: var(--s3);
+  font-size: 14px;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+.lang a { display: inline; padding: 0 var(--s1); }
+.lang a.active { box-shadow: none; text-decoration: underline; }
+
+/* Burger (mobile) */
+.burger {
+  display: none;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  padding: var(--s2);
+}
+.burger span {
+  display: block;
+  width: 26px;
+  height: 3px;
+  margin: 5px 0;
+  background: var(--ink);
+  border-radius: 2px;
+}
+
+@media (max-width: 900px) {
+  .burger { display: block; }
+
+  .menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: var(--s2) var(--s4) var(--s4);
+    background: var(--fond);
+    border-bottom: 1px solid var(--ligne);
+    box-shadow: var(--ombre);
+  }
+  .menu.open { display: flex; }
+
+  .menu a.active { box-shadow: inset 4px 0 0 var(--tilleul); border-radius: 0; }
+  .menu .cta { margin: var(--s3) 0 0; text-align: center; }
+  .lang { margin: var(--s3) 0 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn, .menu a { transition: none; }
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  background: var(--noyer);
+  color: #fff;
+  margin-top: var(--s6);
+  padding: var(--s5) var(--s4) var(--s4);
+}
+
+.footer-inner {
+  max-width: var(--largeur);
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--s4);
+}
+
+.footer .logo-clair,
+.footer .logo-clair:hover { color: #fff; }
+
+.footer-brand p {
+  margin-top: var(--s2);
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+}
+.footer-links a {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.footer-links a:hover { color: var(--fleur); }
+
+.footer a:focus-visible { outline-color: var(--fleur); }
+
+.footer-copy {
+  max-width: var(--largeur);
+  margin: var(--s5) auto 0;
+  padding-top: var(--s3);
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  font-size: 14px;
+  line-height: 22px;
+}
+
+@media (max-width: 900px) {
+  .footer-inner { flex-direction: column; }
+}
