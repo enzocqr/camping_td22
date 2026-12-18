@@ -413,3 +413,117 @@ button:focus-visible {
 @media (max-width: 600px) {
   .valeurs { grid-template-columns: 1fr; }
 }
+
+
+/* ---------- Localisation : plan du camping ---------- */
+.bloc-plan {
+  display: grid;
+  grid-template-columns: 1fr 260px;
+  gap: var(--s4);
+  align-items: start;
+  margin-top: var(--s4);
+}
+
+.plan { position: relative; }
+.plan img {
+  width: 100%;
+  display: block;
+  border-radius: var(--r-bloc);
+  box-shadow: var(--ombre);
+}
+
+.point {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+}
+
+.point .label {
+  position: absolute;
+  bottom: 38px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--ink);
+  color: #fff;
+  padding: var(--s1) var(--s2);
+  border-radius: var(--r-champ);
+  font-size: 13px;
+  line-height: 18px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .2s;
+}
+.point:hover { z-index: 2; }
+.point:hover .label { opacity: 1; }
+
+.type-service { background: var(--pourpre); }
+.type-hebergement { background: var(--ocre-texte); }
+.type-loisir { background: var(--dordogne); }
+
+.legende {
+  background: var(--pierre);
+  border-radius: var(--r-bloc);
+  padding: var(--s4);
+}
+.legende h2 {
+  font-size: 22px;
+  line-height: 30px;
+  margin-bottom: var(--s3);
+}
+.legende ol { list-style: none; }
+.legende li {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  padding: var(--s1) 0;
+}
+.num {
+  width: 26px;
+  height: 26px;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+}
+.types {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2) var(--s3);
+  margin-top: var(--s3);
+  padding-top: var(--s3);
+  border-top: 1px solid var(--ligne);
+  font-size: 14px;
+  color: var(--ink-muted);
+}
+.pastille {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: var(--s1);
+}
+
+@media (max-width: 900px) {
+  .bloc-plan { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .point { width: 22px; height: 22px; font-size: 11px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .point .label { transition: none; }
+}
