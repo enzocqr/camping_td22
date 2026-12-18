@@ -117,6 +117,55 @@
   </div>
 </section>
 
+<section class="section">
+  <p class="surtitre">Pourquoi nous choisir</p>
+  <h2>Ce qui nous distingue des autres campings</h2>
+
+  <div class="grille">
+    <article class="carte">
+      <h3>De grands emplacements</h3>
+      <p>120 m² par emplacement, quand beaucoup de campings de la région se limitent à 80 ou 100 m².</p>
+    </article>
+
+    <article class="carte">
+      <h3>De l'ombre partout</h3>
+      <p>Nos tilleuls centenaires gardent les emplacements au frais, même en plein mois d'août.</p>
+    </article>
+
+    <article class="carte">
+      <h3>Le calme garanti</h3>
+      <p>Pas de discothèque ni de parc aquatique bruyant : ici, on vient pour se reposer.</p>
+    </article>
+
+    <article class="carte">
+      <h3>Des hébergements uniques</h3>
+      <p>Nos cabanes dans les arbres sont rares dans le Périgord noir et se réservent vite.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section">
+  <p class="surtitre">Aux alentours</p>
+  <h2>À visiter près du camping</h2>
+
+  <div class="grille grille-3">
+    <article class="carte">
+      <h3>Sarlat-la-Canéda</h3>
+      <p>À 10 minutes : vieille ville médiévale et marché du samedi matin, avec foie gras, noix et truffes.</p>
+    </article>
+
+    <article class="carte">
+      <h3>Jardins de Marqueyssac</h3>
+      <p>Des jardins suspendus au-dessus de la Dordogne, avec une vue magnifique sur la vallée.</p>
+    </article>
+
+    <article class="carte">
+      <h3>Lascaux IV</h3>
+      <p>La réplique de la célèbre grotte préhistorique, à environ 30 minutes en voiture.</p>
+    </article>
+  </div>
+</section>
+
 <section class="section infos">
   <div>
     <p class="surtitre">Avis des campeurs</p>
@@ -140,24 +189,7 @@
 
 </section>
 
-<section class="section">
-  <p class="surtitre">Les propriétaires</p>
-  <h2>Une affaire de famille</h2>
 
-  <div class="grille">
-    <article class="carte equipe">
-      <img src="/camping_td22/public/img/franck.jpg" alt="Franck, propriétaire">
-      <h3>Franck</h3>
-      <p>Propriétaire et gérant</p>
-    </article>
-
-    <article class="carte equipe">
-      <img src="/camping_td22/public/img/inconnu.jpg" alt="Copropriétaire">
-      <h3>Prénom</h3>
-      <p>Copropriétaire</p>
-    </article>
-  </div>
-</section>
 
 
 
