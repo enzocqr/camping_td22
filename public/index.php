@@ -7,7 +7,6 @@ require_once __DIR__ . '/../app/controllers/accueil.php';
 $routes = [
     'accueil' => 'accueil',
 ];
-
 $page = $_GET['page'] ?? 'accueil';
 
 if (isset($routes[$page])) {
