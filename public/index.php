@@ -16,7 +16,6 @@ if (isset($routes[$page])) {
     require __DIR__ . '/../app/controllers/LocalisationController.php';
 } elseif ($page === 'activites') {
     require __DIR__ . '/../app/controllers/ActivitesController.php';
-<<<<<<< HEAD
 } elseif ($page === 'hebergement' || $page === 'hebergements') {
     require __DIR__ . '/../app/controllers/HebergementController.php';
 } elseif ($page === 'zone-famille') {
@@ -26,10 +25,8 @@ if (isset($routes[$page])) {
 } else {
     http_response_code(404);
     echo 'Page introuvable';
-=======
 } else {
     http_response_code(404);
     $content = '<h1>Page introuvable</h1><p>Cette page arrive bientôt.</p>';
     require __DIR__ . '/../app/views/layout/main.php';
->>>>>>> c0224441de2db8c9188e9b562489baf9aba66585
 }
