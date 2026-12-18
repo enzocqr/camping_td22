@@ -16,6 +16,8 @@ if (isset($routes[$page])) {
     require __DIR__ . '/../app/controllers/LocalisationController.php';
 } elseif ($page === 'activites') {
     require __DIR__ . '/../app/controllers/ActivitesController.php';
+} elseif ($page === 'mentions-legales') {
+    require __DIR__ . '/../app/controllers/MentionsLegalesController.php';
 } else {
     http_response_code(404);
     $content = '<h1>Page introuvable</h1><p>Cette page arrive bientôt.</p>';
