@@ -18,5 +18,6 @@ if (isset($routes[$page])) {
     require __DIR__ . '/../app/controllers/ActivitesController.php';
 } else {
     http_response_code(404);
-    echo 'Page introuvable';
+    $content = '<h1>Page introuvable</h1><p>Cette page arrive bientôt.</p>';
+    require __DIR__ . '/../app/views/layout/main.php';
 }

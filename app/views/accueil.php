@@ -11,8 +11,8 @@
     </a>
   </div>
 
-  <!-- Remplacez ce bloc par : <img class="photo" src="..." alt="Description de la photo"> -->
-  <div class="photo photo-vide" role="img" aria-label="Photo du camping à venir"></div>
+  
+  <img class="photo" src="/camping_td22/public/img/camping.jpg" alt="Vue du camping sous les tilleuls">
 </section>
 
 <section class="section">

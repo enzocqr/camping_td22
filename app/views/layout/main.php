@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -15,6 +15,6 @@
     </main>
 
     <?php include __DIR__  . '/footer.php';?>
-    <script src="/public/js/navbar.js"></script>
+    <script src="/camping_td22/public/js/navbar.js"></script>
 </body>
 </html>
