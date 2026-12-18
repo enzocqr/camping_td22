@@ -379,13 +379,210 @@ button:focus-visible {
   .grille, .grille-3 { grid-template-columns: 1fr; }
   .infos { padding: var(--s4); }
 }
-.plan {
-    position: relative;
-    max-width: 1000px;
-    }
-    .plan img {
-    width: 100%;
+
+
+/* ---------- Localisation : plan du camping ---------- */
+.bloc-plan {
+  display: grid;
+  grid-template-columns: 1fr 260px;
+  gap: var(--s4);
+  align-items: start;
+  margin-top: var(--s4);
+}
+
+.plan { position: relative; }
+.plan img {
+  width: 100%;
+  display: block;
+  border-radius: var(--r-bloc);
+  box-shadow: var(--ombre);
+}
+
+.point {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+}
+
+.point .label {
+  position: absolute;
+  bottom: 38px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--ink);
+  color: #fff;
+  padding: var(--s1) var(--s2);
+  border-radius: var(--r-champ);
+  font-size: 13px;
+  line-height: 18px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .2s;
+}
+.point:hover { z-index: 2; }
+.point:hover .label { opacity: 1; }
+
+.type-service { background: var(--pourpre); }
+.type-hebergement { background: var(--ocre-texte); }
+.type-loisir { background: var(--dordogne); }
+
+.legende {
+  background: var(--pierre);
+  border-radius: var(--r-bloc);
+  padding: var(--s4);
+}
+.legende h2 {
+  font-size: 22px;
+  line-height: 30px;
+  margin-bottom: var(--s3);
+}
+.legende ol { list-style: none; }
+.legende li {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  padding: var(--s1) 0;
+}
+.num {
+  width: 26px;
+  height: 26px;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+}
+.types {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2) var(--s3);
+  margin-top: var(--s3);
+  padding-top: var(--s3);
+  border-top: 1px solid var(--ligne);
+  font-size: 14px;
+  color: var(--ink-muted);
+}
+.pastille {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: var(--s1);
+}
+
+@media (max-width: 900px) {
+  .bloc-plan { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .point { width: 22px; height: 22px; font-size: 11px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .point .label { transition: none; }
+}
+
+
+/* ---------- Pages des zones d'hébergement ---------- */
+.hero-texte .etiquette { margin-bottom: var(--s3); }
+.infos .btn { margin-top: var(--s3); }
+
+/* Bordure de la couleur de la zone en haut de la carte */
+.carte-zone { border-top: 4px solid var(--ligne); }
+.bord-campeurs { border-top-color: var(--tilleul); }
+.bord-famille { border-top-color: var(--ocre-texte); }
+.bord-famille h3 { color: var(--ocre-texte); }
+
+/* Surface et capacité */
+.caracteristiques {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+  margin-bottom: var(--s3);
+}
+.caracteristiques li {
+  padding: 0 var(--s2);
+  border: 1px solid var(--ligne);
+  border-radius: var(--r-champ);
+  background: var(--fond);
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 700;
+  color: var(--ink-muted);
+}
+
+/* Liste des équipements avec une coche */
+.liste-equipements {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--s3) var(--s4);
+}
+.liste-equipements li {
+  position: relative;
+  padding-left: var(--s4);
+}
+.liste-equipements li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  font-weight: 700;
+  color: var(--tilleul);
+}
+
+@media (max-width: 900px) {
+  .liste-equipements { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) {
+  .liste-equipements { grid-template-columns: 1fr; }
+}
+
+/* Page Hébergements : deux zones côte à côte */
+.grille-2 { grid-template-columns: repeat(2, 1fr); margin-top: var(--s4); }
+.lien-zone { margin-top: var(--s3); }
+@media (max-width: 600px) {
+  .grille-2 { grid-template-columns: 1fr; }
+}
+
+/* Sous-menu Hébergements : zone famille et zone campeurs */
+.sous-menu { position: relative; }
+.sous-menu ul {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 200px;
+  list-style: none;
+  padding: var(--s2);
+  background: var(--fond);
+  border: 1px solid var(--ligne);
+  border-radius: var(--r-bouton);
+  box-shadow: var(--ombre);
+}
+.sous-menu:hover ul,
+.sous-menu:focus-within ul { display: block; }
+
+@media (max-width: 900px) {
+  .sous-menu ul {
     display: block;
+    position: static;
+    padding: 0 0 0 var(--s4);
+    border: 0;
+    box-shadow: none;
+  }
     }
 
 /* ---------- Valeurs ---------- */
