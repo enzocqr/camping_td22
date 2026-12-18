@@ -16,9 +16,11 @@ if (isset($routes[$page])) {
     require __DIR__ . '/../app/controllers/LocalisationController.php';
 } elseif ($page === 'activites') {
     require __DIR__ . '/../app/controllers/ActivitesController.php';
+} elseif ($page === 'hebergement' || $page === 'hebergements') {
+    require __DIR__ . '/../app/controllers/HebergementController.php';
 } elseif ($page === 'zone-famille') {
     require __DIR__ . '/../app/controllers/ZoneFamilleController.php';
-} elseif ($page === 'zone-campeurs') {
+} elseif ($page === 'zone-campeurs' || $page === 'zone-campeur') {
     require __DIR__ . '/../app/controllers/ZoneCampeursController.php';
 } else {
     http_response_code(404);

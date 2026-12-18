@@ -549,3 +549,38 @@ button:focus-visible {
 @media (max-width: 600px) {
   .liste-equipements { grid-template-columns: 1fr; }
 }
+
+/* Page Hébergements : deux zones côte à côte */
+.grille-2 { grid-template-columns: repeat(2, 1fr); margin-top: var(--s4); }
+.lien-zone { margin-top: var(--s3); }
+@media (max-width: 600px) {
+  .grille-2 { grid-template-columns: 1fr; }
+}
+
+/* Sous-menu Hébergements : zone famille et zone campeurs */
+.sous-menu { position: relative; }
+.sous-menu ul {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 200px;
+  list-style: none;
+  padding: var(--s2);
+  background: var(--fond);
+  border: 1px solid var(--ligne);
+  border-radius: var(--r-bouton);
+  box-shadow: var(--ombre);
+}
+.sous-menu:hover ul,
+.sous-menu:focus-within ul { display: block; }
+
+@media (max-width: 900px) {
+  .sous-menu ul {
+    display: block;
+    position: static;
+    padding: 0 0 0 var(--s4);
+    border: 0;
+    box-shadow: none;
+  }
+}

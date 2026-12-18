@@ -15,6 +15,6 @@
     </main>
 
     <?php include __DIR__  . '/footer.php';?>
-    <script src="/public/js/navbar.js"></script>
+    <script src="/camping_td22/public/js/navbar.js"></script>
 </body>
 </html>
