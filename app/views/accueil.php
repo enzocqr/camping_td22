@@ -25,6 +25,7 @@
       <h3>Tentes et caravanes</h3>
       <p>Emplacements ombragés de 120 m², avec électricité et point d'eau.</p>
       <p class="prix">À partir de 24 € la nuit</p>
+      <a href="/camping_td22/public/index.php?page=zone-campeurs">Voir la zone campeurs</a>
     </article>
 
     <article class="carte">
@@ -39,6 +40,7 @@
       <h3>Chalets et mobil-homes</h3>
       <p>De 4 à 6 personnes, avec terrasse et cuisine équipée.</p>
       <p class="prix">À partir de 89 € la nuit</p>
+      <a href="/camping_td22/public/index.php?page=zone-famille">Voir la zone famille</a>
     </article>
 
     <article class="carte">
