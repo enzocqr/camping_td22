@@ -11,8 +11,51 @@
     </a>
   </div>
 
-  <!-- Remplacez ce bloc par : <img class="photo" src="..." alt="Description de la photo"> -->
-  <div class="photo photo-vide" role="img" aria-label="Photo du camping à venir"></div>
+  
+  <img class="photo" src="/camping_td22/public/img/camping.jpg" alt="Vue du camping sous les tilleuls">
+</section>
+
+<section class="section">
+  <p class="surtitre">Nos valeurs</p>
+  <h2>Ce qui compte pour nous</h2>
+
+  <div class="valeurs">
+    <div class="valeur">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M20 14a8 8 0 1 1-10-10 6 6 0 0 0 10 10Z"/>
+      </svg>
+      <h3>Le calme</h3>
+      <p>Pas de musique forte, pas de foule. Le soir, on entend les grillons.</p>
+    </div>
+
+    <div class="valeur">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 21v-7"/>
+        <path d="M12 14c-4 0-7-3-7-7 4 0 7 3 7 7Z"/>
+        <path d="M12 14c4 0 7-3 7-7-4 0-7 3-7 7Z"/>
+      </svg>
+      <h3>La nature</h3>
+      <p>Nous gardons les arbres existants et nous limitons les emplacements pour préserver l'ombre.</p>
+    </div>
+
+    <div class="valeur">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M8 3h8l-1 8a3 3 0 0 1-6 0L8 3Z"/>
+        <path d="M12 14v7"/>
+        <path d="M9 21h6"/>
+      </svg>
+      <h3>Le terroir</h3>
+      <p>Noix, fromages et vins de Bergerac viennent de producteurs voisins.</p>
+    </div>
+
+    <div class="valeur">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 20C5 15 3 11 3 8a4.5 4.5 0 0 1 9-1 4.5 4.5 0 0 1 9 1c0 3-2 7-9 12Z"/>
+      </svg>
+      <h3>L'accueil</h3>
+      <p>Une équipe présente tous les jours, qui connaît le Périgord et vous conseille.</p>
+    </div>
+  </div>
 </section>
 
 <section class="section">
@@ -92,5 +135,90 @@
       <li>Sarlat à 10 minutes en voiture</li>
       <li>Château de Beynac à 15 minutes</li>
     </ul>
+  </div>
+
+
+</section>
+
+<section class="section">
+  <p class="surtitre">Les propriétaires</p>
+  <h2>Une affaire de famille</h2>
+
+  <div class="grille">
+    <article class="carte equipe">
+      <img src="/camping_td22/public/img/franck.jpg" alt="Franck, propriétaire">
+      <h3>Franck</h3>
+      <p>Propriétaire et gérant</p>
+    </article>
+
+    <article class="carte equipe">
+      <img src="/camping_td22/public/img/inconnu.jpg" alt="Copropriétaire">
+      <h3>Prénom</h3>
+      <p>Copropriétaire</p>
+    </article>
+  </div>
+</section>
+
+
+
+<section class="section">
+  <p class="surtitre">Les propriétaires</p>
+  <h2>Une affaire de famille</h2>
+
+  <div class="grille">
+    <article class="carte equipe">
+      <h3>Franck Delmas</h3>
+      <p class="role">Propriétaire et gérant</p>
+      <p>Né à Sarlat, Franck a repris le camping familial en 2008. Il connaît chaque coin de la vallée et vous conseille volontiers sur les balades à faire.</p>
+    </article>
+
+    <article class="carte equipe">
+      <h3>Hélène Delmas</h3>
+      <p class="role">Copropriétaire</p>
+      <p>Hélène s'occupe des réservations et de la gestion du camping. C'est elle qui a imaginé les cabanes dans les arbres.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section">
+  <p class="surtitre">L'équipe</p>
+  <h2>Ceux qui vous accueillent</h2>
+
+  <div class="grille grille-3">
+    <article class="carte equipe">
+      <h3>Camille Roux</h3>
+      <p class="role">Responsable de l'accueil</p>
+      <p>Elle vous accueille à votre arrivée et répond à toutes vos questions sur la région.</p>
+    </article>
+
+    <article class="carte equipe">
+      <h3>Yanis Benali</h3>
+      <p class="role">Responsable des animations</p>
+      <p>Il organise les soirées, les tournois et le club enfants pendant tout l'été.</p>
+    </article>
+
+    <article class="carte equipe">
+      <h3>Lucas Martin</h3>
+      <p class="role">Maître-nageur</p>
+      <p>Il surveille la piscine et donne des cours de natation aux enfants le matin.</p>
+    </article>
+
+    <article class="carte equipe">
+      <h3>Thierry Lagarde</h3>
+      <p class="role">Responsable technique</p>
+      <p>Électricité, plomberie, réparations : il veille à ce que tout fonctionne.</p>
+    </article>
+
+    <article class="carte equipe">
+      <h3>Sophie Bernard</h3>
+      <p class="role">Responsable de l'entretien</p>
+      <p>Avec son équipe, elle garde les sanitaires, les chalets et les espaces communs impeccables.</p>
+    </article>
+
+    <article class="carte equipe">
+      <h3>Marco Rossi</h3>
+      <p class="role">Responsable du snack-bar</p>
+      <p>Pizzas, glaces et spécialités du Périgord : il régale les campeurs midi et soir.</p>
+    </article>
   </div>
 </section>
