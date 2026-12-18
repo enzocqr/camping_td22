@@ -16,6 +16,49 @@
 </section>
 
 <section class="section">
+  <p class="surtitre">Nos valeurs</p>
+  <h2>Ce qui compte pour nous</h2>
+
+  <div class="valeurs">
+    <div class="valeur">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M20 14a8 8 0 1 1-10-10 6 6 0 0 0 10 10Z"/>
+      </svg>
+      <h3>Le calme</h3>
+      <p>Pas de musique forte, pas de foule. Le soir, on entend les grillons.</p>
+    </div>
+
+    <div class="valeur">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 21v-7"/>
+        <path d="M12 14c-4 0-7-3-7-7 4 0 7 3 7 7Z"/>
+        <path d="M12 14c4 0 7-3 7-7-4 0-7 3-7 7Z"/>
+      </svg>
+      <h3>La nature</h3>
+      <p>Nous gardons les arbres existants et nous limitons les emplacements pour préserver l'ombre.</p>
+    </div>
+
+    <div class="valeur">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M8 3h8l-1 8a3 3 0 0 1-6 0L8 3Z"/>
+        <path d="M12 14v7"/>
+        <path d="M9 21h6"/>
+      </svg>
+      <h3>Le terroir</h3>
+      <p>Noix, fromages et vins de Bergerac viennent de producteurs voisins.</p>
+    </div>
+
+    <div class="valeur">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 20C5 15 3 11 3 8a4.5 4.5 0 0 1 9-1 4.5 4.5 0 0 1 9 1c0 3-2 7-9 12Z"/>
+      </svg>
+      <h3>L'accueil</h3>
+      <p>Une équipe présente tous les jours, qui connaît le Périgord et vous conseille.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
   <p class="surtitre">Hébergements</p>
   <h2>Quatre zones, quatre ambiances</h2>
 
