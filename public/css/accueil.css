@@ -60,3 +60,37 @@ h1, h2, h3 { font-family: var(--font-titre); }
     .hero h1 { font-size: 30px; line-height: 38px; }
     .presentation h2 { font-size: 24px; line-height: 32px; }
 }
+.equipe img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  .equipe {
+    text-align: center;
+  }
+  .equipe {
+    text-align: center;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+  }
+  
+  .avatar {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 12px;
+    border-radius: 50%;
+    overflow: hidden;
+  }
+  
+  .avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .avatar img.inconnu {
+    transform: scale(1.35);
+  }
