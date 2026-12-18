@@ -13,7 +13,7 @@
     </button>
 
     <ul class="menu" id="menu">
-      <li><a class="active" href="#">Accueil</a></li>
+      <li><a class="active" href="/camping_td22/public/index.php?page=accueil">Accueil</a></li>
       <li><a href="#">Hébergements</a></li>
       <li><a href="/camping_td22/public/index.php?page=activites">Activités</a></li>
       <li><a href="#">Tarifs</a></li>
