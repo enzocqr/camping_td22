@@ -1,9 +1,22 @@
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sous les tilleuls - Camping 5 étoiles en Périgord</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-</head>
+<?php
+ini_set('display_errors', 1);
+error_reporting(E_ALL);
+
+require_once __DIR__ . '/../app/controllers/accueil.php';
+
+$routes = [
+    'accueil' => 'accueil',
+];
+
+$page = $_GET['page'] ?? 'accueil';
+
+if (isset($routes[$page])) {
+    $routes[$page]();
+} elseif ($page === 'localisation') {
+    require __DIR__ . '/../app/controllers/LocalisationController.php';
+} elseif ($page === 'activites') {
+    require __DIR__ . '/../app/controllers/ActivitesController.php';
+} else {
+    http_response_code(404);
+    echo 'Page introuvable';
+}
