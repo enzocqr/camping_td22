@@ -68,6 +68,7 @@
       <h3>Tentes et caravanes</h3>
       <p>Emplacements ombragés de 120 m², avec électricité et point d'eau.</p>
       <p class="prix">À partir de 24 € la nuit</p>
+      <a href="/camping_td22/public/index.php?page=zone-campeurs">Voir la zone campeurs</a>
     </article>
 
     <article class="carte">
@@ -82,6 +83,7 @@
       <h3>Chalets et mobil-homes</h3>
       <p>De 4 à 6 personnes, avec terrasse et cuisine équipée.</p>
       <p class="prix">À partir de 89 € la nuit</p>
+      <a href="/camping_td22/public/index.php?page=zone-famille">Voir la zone famille</a>
     </article>
 
     <article class="carte">
@@ -133,5 +135,90 @@
       <li>Sarlat à 10 minutes en voiture</li>
       <li>Château de Beynac à 15 minutes</li>
     </ul>
+  </div>
+
+
+</section>
+
+<section class="section">
+  <p class="surtitre">Les propriétaires</p>
+  <h2>Une affaire de famille</h2>
+
+  <div class="grille">
+    <article class="carte equipe">
+      <img src="/camping_td22/public/img/franck.jpg" alt="Franck, propriétaire">
+      <h3>Franck</h3>
+      <p>Propriétaire et gérant</p>
+    </article>
+
+    <article class="carte equipe">
+      <img src="/camping_td22/public/img/inconnu.jpg" alt="Copropriétaire">
+      <h3>Prénom</h3>
+      <p>Copropriétaire</p>
+    </article>
+  </div>
+</section>
+
+
+
+<section class="section">
+  <p class="surtitre">Les propriétaires</p>
+  <h2>Une affaire de famille</h2>
+
+  <div class="grille">
+    <article class="carte equipe">
+      <h3>Franck Delmas</h3>
+      <p class="role">Propriétaire et gérant</p>
+      <p>Né à Sarlat, Franck a repris le camping familial en 2008. Il connaît chaque coin de la vallée et vous conseille volontiers sur les balades à faire.</p>
+    </article>
+
+    <article class="carte equipe">
+      <h3>Hélène Delmas</h3>
+      <p class="role">Copropriétaire</p>
+      <p>Hélène s'occupe des réservations et de la gestion du camping. C'est elle qui a imaginé les cabanes dans les arbres.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section">
+  <p class="surtitre">L'équipe</p>
+  <h2>Ceux qui vous accueillent</h2>
+
+  <div class="grille grille-3">
+    <article class="carte equipe">
+      <h3>Camille Roux</h3>
+      <p class="role">Responsable de l'accueil</p>
+      <p>Elle vous accueille à votre arrivée et répond à toutes vos questions sur la région.</p>
+    </article>
+
+    <article class="carte equipe">
+      <h3>Yanis Benali</h3>
+      <p class="role">Responsable des animations</p>
+      <p>Il organise les soirées, les tournois et le club enfants pendant tout l'été.</p>
+    </article>
+
+    <article class="carte equipe">
+      <h3>Lucas Martin</h3>
+      <p class="role">Maître-nageur</p>
+      <p>Il surveille la piscine et donne des cours de natation aux enfants le matin.</p>
+    </article>
+
+    <article class="carte equipe">
+      <h3>Thierry Lagarde</h3>
+      <p class="role">Responsable technique</p>
+      <p>Électricité, plomberie, réparations : il veille à ce que tout fonctionne.</p>
+    </article>
+
+    <article class="carte equipe">
+      <h3>Sophie Bernard</h3>
+      <p class="role">Responsable de l'entretien</p>
+      <p>Avec son équipe, elle garde les sanitaires, les chalets et les espaces communs impeccables.</p>
+    </article>
+
+    <article class="carte equipe">
+      <h3>Marco Rossi</h3>
+      <p class="role">Responsable du snack-bar</p>
+      <p>Pizzas, glaces et spécialités du Périgord : il régale les campeurs midi et soir.</p>
+    </article>
   </div>
 </section>

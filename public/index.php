@@ -18,7 +18,14 @@ if (isset($routes[$page])) {
     require __DIR__ . '/../app/controllers/ActivitesController.php';
 } elseif ($page === 'mentions-legales') {
     require __DIR__ . '/../app/controllers/MentionsLegalesController.php';
-} else {
+} elseif ($page === 'hebergement' || $page === 'hebergements') {
+    require __DIR__ . '/../app/controllers/HebergementController.php';
+} elseif ($page === 'zone-famille') {
+    require __DIR__ . '/../app/controllers/ZoneFamilleController.php';
+} elseif ($page === 'zone-campeurs' || $page === 'zone-campeur') {
+    require __DIR__ . '/../app/controllers/ZoneCampeursController.php';
+} 
+else {
     http_response_code(404);
     $content = '<h1>Page introuvable</h1><p>Cette page arrive bientôt.</p>';
     require __DIR__ . '/../app/views/layout/main.php';
