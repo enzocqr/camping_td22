@@ -14,6 +14,8 @@ if (isset($routes[$page])) {
     $routes[$page]();
 } elseif ($page === 'localisation') {
     require __DIR__ . '/../app/controllers/LocalisationController.php';
+} elseif ($page === 'activites') {
+    require __DIR__ . '/../app/controllers/ActivitesController.php';
 } else {
     http_response_code(404);
     echo 'Page introuvable';
